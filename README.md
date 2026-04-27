@@ -1,0 +1,2 @@
+# minimalist website
+In the past, I have created versions of my website utilizing complex React frameworks such as NextJS or SvelteKit. While these are very nice, and relatively easy to work with, I randomly wanted to see what it would be like to make my personal home-on-the-internet extremely simple - using just HTML / CSS and maybe a bit of JavaScript. This is my attempt at that! It feels slightly refreshing to go back to the basics in the age of LLMs. It almost feels like an lite act of defiance to some degree.
